@@ -1,0 +1,17 @@
+{
+    "/chat/conversation": false,
+    "/echo": false,
+    "/logs": true,
+    "/status": true,
+    "/maintenance": true,
+    "/maintenance/*": true,
+    "/report": false,
+    "/report/*": true,
+    "/dashboard": true,
+    "/dashboard/*": true,
+    "/download": true,
+    "/upload": true,
+    "/upload/config": true,
+    "/watsonws/rest/watson/*": true,
+    "/public": true
+}

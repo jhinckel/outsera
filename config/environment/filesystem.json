@@ -1,0 +1,8 @@
+{
+    "protocol": "http",
+    "host": "localhost",
+    "port": 6001,
+    "path": "/watsonws/rest/watson",
+    "user": "watson",
+    "password": "#watson_rede#"
+}

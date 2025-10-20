@@ -1,0 +1,21 @@
+{
+    "watson": {
+        "isAdmin": true
+    },
+    "jeison.hinckel": {
+        "isAdmin": true,
+        "isSuperUser": true
+    },
+    "claiton.silva": {
+        "isAdmin": true
+    },
+    "eliana.hoffmeister": {
+        "isAdmin": true
+    },
+    "fpetry": {
+        "isAdmin": true
+    },
+    "vcoelho": {
+        "isAdmin": true        
+    }
+}

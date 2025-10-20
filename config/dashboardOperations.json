@@ -1,0 +1,25 @@
+{
+    "feedback": {
+        "viewName": "feedback",
+        "designName": "dashboard",
+        "filters": {
+            "gestorRemoto": "feedbackGR",
+            "none": "feedback"
+        },
+        "schema": "feedback",
+        "listFunction": "scoreGroup",
+        "queryArgs": {
+            "startkey": 19700101,
+            "endkey": 21000101
+        }
+    },
+    "counters": {
+        "viewName": "counters",
+        "designName": "dashboard",
+        "schema": "counters",
+        "queryArgs": {
+            "startkey": 19700101,
+            "endkey": 21000101
+        }
+    }
+}

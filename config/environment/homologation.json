@@ -1,0 +1,8 @@
+{
+    "protocol": "https",
+    "host": "cap-sg-prd-4.integration.ibmcloud.com",
+    "port": 16508,
+    "path": "/watsonws/rest/watson",
+    "user": "watson",
+    "password": "#watson#"
+}

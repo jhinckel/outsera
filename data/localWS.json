@@ -1,0 +1,108 @@
+{
+    "consultaUsuarioWeb": {
+        "sucesso": true,
+        "codigoUsuario": 4363,
+        "usuario": "fuelcontrol",
+        "nomeUsuario": "VINICIOS FERNANDES",
+        "email": "teste@edenred.com",
+        "cpf": "34530551873",
+        "grupo": "CONTRATADO",
+        "permissoes": {
+            "desbloqueio": true,
+            "bloqueio": true,
+            "inclusaoLimite": true,
+            "inclusaoCredito": true,
+            "liberarRestricao": true,
+            "alterarVeiculo": true,
+            "alterarMotorista": true,
+            "alterarUsuario": true,
+            "faleConosco": true
+        },
+        "clientes": [{
+                "codigoCliente": 24200,
+                "razaoSocial": "CLIENTE 24200",
+                "tipoCartao": {
+                    "nome": "FUEL CONTROL",
+                    "codigo": 4
+                }
+            },
+            {
+                "codigoCliente": 100396,
+                "razaoSocial": "CLIENTE 100396",
+                "tipoCartao": {
+                    "nome": "FUEL CONTROL",
+                    "codigo": 4
+                }
+            },
+            {
+                "codigoCliente": 2010,
+                "razaoSocial": "CLIENTE 2010",
+                "tipoCartao": {
+                    "nome": "FUEL CONTROL",
+                    "codigo": 4
+                }
+            }
+        ]
+    },
+    "consultaClienteWeb": {
+        "sucesso": true,
+        "codigoCliente": 2010,
+        "tipoCartao": {
+            "nome": "FUEL CONTROL",
+            "codigo": 4
+        },
+        "cartaoPorMotorista": true,
+        "cartaoPorVeiculo": false,
+        "nomeFantasia": "CLIENTE 2010",
+        "cnpj": "94410362000102",
+        "grupoEconomico": "grupoEconomico",
+        "status": "status",
+        "comercial": {
+            "gerenteVenda": "ALEXANDRE LEME PEREIRA LEITE",
+            "tarifas": [
+                {
+                    "tipoTarifa": "PROCESSAMENTO CONSULTA DE SALDO (POS)",
+                    "codigoTipoTarifa": 4,
+                    "valor": 0,
+                    "percentual": 0
+                },
+                {
+                    "tipoTarifa": "PROCESSAMENTO CONSULTA DE SALDO (POS)",
+                    "codigoTipoTarifa": 4,
+                    "valor": 0,
+                    "percentual": 0
+                },
+                {
+                    "tipoTarifa": "SEGUNDA VIA",
+                    "codigoTipoTarifa": 3,
+                    "valor": 5,
+                    "percentual": 0
+                },
+                {
+                    "tipoTarifa": "ANUIDADE",
+                    "codigoTipoTarifa": 5,
+                    "valor": 0,
+                    "percentual": 0
+                },
+                {
+                    "tipoTarifa": "ANUIDADE",
+                    "codigoTipoTarifa": 5,
+                    "valor": 0,
+                    "percentual": 0
+                }
+            ]
+        },
+        "contrato": {
+            "juros": 6,
+            "multa": 2
+        },
+        "modulos": {
+            "possuiAgrupamentoRestricoes": false,
+            "possuiSistemaInformativoRestritivo": false
+        }
+    },
+    "insereProtocoloAtendimento": {
+        "sucesso": true,
+        "numeroProtocolo": 123456789
+    }
+}

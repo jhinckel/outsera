@@ -1,0 +1,8 @@
+{
+    "protocol": "https",
+    "host": "localhost",
+    "port": 443,
+    "path": "/watsonws/rest/watson",
+    "user": "watson",
+    "password": "#watson#"
+}

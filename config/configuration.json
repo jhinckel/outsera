@@ -1,0 +1,59 @@
+{
+    "workspaceID": "bbf74526-4473-4bd1-8064-4e9fb2c3810b",
+    "firstErrorMessage": "Oi! A EVA está em manutenção agora, mas logo logo ela volta 😉 <br> Enquanto isso, conte com o nosso atendimento por telefone, no 51 4002 4099.",
+    "secondErrorMessage": "Ainda não estou disponível, tenta voltar aqui daqui uns minutos!",
+    "expiredSessionMessage": "Ops, sua sessão expirou! Recarregue a página para recomeçar 😉",
+    "defaultSolicitationMessage": "Solicitado pelo usuário através da EVA.",
+    "developmentDatabase": "Cloudant-development",
+    "timezone": "America/Sao_Paulo",
+    "summerTime": true,
+    "apiDatabase": "CLIENTE",
+    "monthsToKeepDataIntoDatabase": 6,
+    "daysToKeepErrorsIntoDatabase": 30,
+    "localRunningPort": 6001,
+    "deleteFuelingRestrictionsInformation": false,
+    "contextCacheEnabled": true,
+    "daysToKeepErrors": 7,
+    "contextCacheTTL": 3600,
+    "bluemixTimezoneOffset": 2,
+    "gzipJsonEnabled": false,
+    "maxJSONSize": 30000,
+    "defaultControllerFunction": "start",
+    "httpRetries": 2,
+    "defaultProtocolMessage": "Protocolo gerado automaticamente pelo Chatbot no aplicativo usuário. Histórico da conversa está disponível na aba Anexos.",
+    "loginPage": "https://tlog-cliente.mybluemix.net/login",
+    "smsEnabled": false,
+    "writeCountersInterval": 10,
+    "wsProperties": {
+        "atualizarQuilometragem": {
+            "notifications": {
+                "email": {
+                    "enabled": true,
+                    "type": [
+                        "EMAIL_AJUSTE_QUILOMETRAGEM"
+                    ]
+                }
+            }
+        },
+        "incluirSaldoAbastecimento": {
+            "notifications": {
+                "email": {
+                    "enabled": true,
+                    "type": [
+                        "EMAIL_TRANSFERENCIA_SALDO_CARTAO"
+                    ]
+                }
+            }
+        },
+        "liberarRestricao": {
+            "notifications": {
+                "email": {
+                    "enabled": true,
+                    "type": [
+                        "EMAIL_LIBERACAO_RESTRICAO"
+                    ]
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "protocol": "http",
+    "host": "cap-sg-prd-2.integration.ibmcloud.com",
+    "port": 17291,
+    "path": "/app-watson/rest/watson",
+    "user": "watson_rede",
+    "localPasswordKey": "544c4f474150505f555345523f"
+}

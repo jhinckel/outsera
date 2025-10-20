@@ -1,0 +1,62 @@
+{
+    "version": {
+        "path": "version",
+        "method": "GET"
+    },
+    "login": {
+        "path": "login",
+        "method": "POST",
+        "params": {}
+    },
+    "config": {
+        "path": "consultaUsuarioWeb",
+        "object": "usuarioWeb",
+        "controller": "usuarioWebController",
+        "method": "POST",
+        "params": {
+            "codigoUsuario": "config.codigoUsuario"
+        }
+    },
+    "clienteWeb": {
+        "path": "consultaClienteWeb",
+        "object": "clienteWeb",
+        "method": "POST",
+        "params": {
+            "codigoCliente": "<completar>"
+        }
+    },
+    "feedback": {
+        "object": "feedback",
+        "controller": "feedbackController",
+        "method": "POST",
+        "params": {
+            "codigoUsuario": "config.codigoUsuario",
+            "conversation_id": "conversation_id",
+            "score": "feedback.score"
+        }
+    },
+    "protocoloAtendimento": {
+        "path": "insereProtocoloAtendimento",
+        "method": "POST",
+        "object": "protocoloAtendimento",
+        "controller": "protocoloAtendimentoController",
+        "params": {
+            "conversationId": "protocolData.conversation_id",
+            "status": "protocolData.situacaoProtocolo",
+            "severidade": "protocolData.severidade",
+            "tipoOcorrencia": "protocolData.tipoOcorrencia",
+            "classificacao": "protocolData.classificacao",
+            "retornoDesejado": "protocolData.retornoDesejado",
+            "origem": "protocolData.origem",
+            "celula": "protocolData.area",
+            "nomeContato": "protocolData.nomeContato",
+            "emailContato": "protocolData.emailContato",
+            "formaContato": "protocolData.formaContato",
+            "codigoCliente": "protocolData.codigoCliente",
+            "codigoUsuarioCartao": "protocolData.codigoUsuarioCartao",
+            "codigoEstabelecimento": "protocolData.codigoEstabelecimento",
+            "descricaoOcorrencia": "${defaultProtocolMessage}",
+            "dataBase": "${apiDatabase}"
+        }
+    }
+}
